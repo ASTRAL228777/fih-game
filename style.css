@@ -259,7 +259,7 @@ input:focus-visible,
 }
 
 /* ============================================================
-   === КНОПКА СБРОСА + ПЕРЕКЛЮЧЕНИЕ ЯЗЫКА ===
+   === КНОПКА СБРОСА ===
    ============================================================ */
 
 .top-right-bar {
@@ -267,9 +267,6 @@ input:focus-visible,
   top: 20px;
   right: 20px;
   z-index: 200;
-  display: flex;
-  align-items: center;
-  gap: 8px;
 }
 .reset-btn-top {
   display: flex;
@@ -297,37 +294,9 @@ input:focus-visible,
   box-shadow: 0 0 35px rgba(244, 63, 94, 0.6);
   transform: translateY(-1px);
 }
-
-.lang-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 10px 16px;
-  background: rgba(10, 20, 40, 0.85);
-  backdrop-filter: blur(10px);
-  border: 2px solid rgba(100, 200, 255, 0.4);
-  border-radius: 50px;
-  color: #7dd3fc;
-  font-size: 13px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.25s ease;
-  letter-spacing: 1px;
-  box-shadow: 0 0 20px rgba(0, 150, 255, 0.25);
-}
-.lang-btn:hover {
-  background: rgba(0, 150, 255, 0.15);
-  border-color: rgba(100, 200, 255, 0.9);
-  color: #fff;
-  box-shadow: 0 0 35px rgba(0, 200, 255, 0.6);
-  transform: translateY(-1px);
-}
-
 @media (max-width: 600px) {
   .reset-btn-top .rb-text { display: none; }
   .reset-btn-top { padding: 10px; width: 46px; height: 46px; justify-content: center; }
-  .lang-btn { padding: 10px 12px; font-size: 12px; }
   .top-right-bar { top: 12px; right: 12px; }
 }
 
